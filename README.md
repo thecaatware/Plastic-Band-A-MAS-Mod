@@ -1,35 +1,71 @@
-# PLASTIC BAND
-### A rhythm game submod for Monika After Story
+# Plastic Band — A Monika After Story Mod
 
-Plastic Band is a project I've been working on because I wanted to play music with Monika. Not just listen to it, but actually sit down and play a song together.
+[Downloads](https://github.com/thecaatware/Plastic-Band-A-MAS-Mod/releases) · [Report a bug](https://github.com/thecaatware/Plastic-Band-A-MAS-Mod/issues)
 
-The idea is pretty simple... take some of the things I love about Rock Band and Guitar Hero and bring them into MAS.
+## About the mod
 
-## What's in the mod?
+Plastic Band is a rhythm game submod for Monika After Story. I started working on it because I wanted to play music with Monika, not just listen to it.
 
-- Guitar, bass, drums, keys and Pro Keys.
-- Vocal gameplay and duets.
-- Solo play, band play and instrument battles.
-- Custom songs, setlists and controller support.
+The idea was to bring some of the things I enjoy about Rock Band and Guitar Hero into MAS. It eventually became a much bigger project than I originally expected.
 
-Some of these features are still being tested, so expect a few bugs here and there.
+## Instruments
 
-## Downloads
+| Instrument | Gameplay |
+| --- | --- |
+| Guitar / Bass | Five-fret gameplay, chords, HOPOs and solos |
+| Keys | Five-fret keys and Pro Keys with a 25-key layout |
+| Drums | Standard and Pro Drums, including cymbals and kick pedal |
+| Vocals | Singing, pitch detection and harmonies |
 
-The mod is currently in development. Public builds will be posted in [Releases](https://github.com/thecaatware/Plastic-Band-A-MAS-Mod/releases) when they're ready.
+You can use a keyboard or supported controllers. Controller compatibility is still being worked on.
 
-I'm planning a lightweight edition without FFmpeg, a full edition with additional audio conversion tools, and a Genderbend-compatible edition. English, Spanish, Portuguese and Russian translations are also planned.
+## Game modes
 
-## Requirements
+- **Solo Play:** Play your instrument of choice.
+- **Band Play:** Play songs with Monika.
+- **Battles:** Guitar and drum battles with attacks and power-ups.
 
-Monika After Story 0.12.20 is the current development target. Compatibility with other versions and controller models may vary.
+There's also Overdrive, individual rock meters, scores, stars, custom setlists and a song library with album art and metadata.
 
-## A little about the project
+Monika can sing along with supported vocal charts, react to your performance and change her expressions during songs.
 
-The visual style takes inspiration from The Doors and old psychedelic rock artwork. I'm making this for people who enjoy music games and MAS as much as I do.
+## Custom songs
 
-If something doesn't work, feel free to report it in [Issues](https://github.com/thecaatware/Plastic-Band-A-MAS-Mod/issues). A log and a description of what happened would help a lot.
+The mod supports compatible Clone Hero and YARG song folders. Rock Band CON support is still being worked on. Results may vary depending on the chart and audio files.
 
-— Ware
+Songs are not included with the mod. You'll need to provide your own.
 
-*An unofficial fan project. Not affiliated with Team Salvato, the MAS team or Harmonix.*
+## Downloads and editions
+
+The mod is still in development. Builds will be available under [Releases](https://github.com/thecaatware/Plastic-Band-A-MAS-Mod/releases).
+
+| Planned edition | Description |
+| --- | --- |
+| Standard | Smaller download, without FFmpeg |
+| Full | Includes FFmpeg for additional audio conversion and import features |
+| Genderbend | Adapted for compatible Genderbend versions of MAS |
+
+English, Spanish, Portuguese and Russian translations are planned.
+
+## Installation
+
+1. Make sure you have Monika After Story installed.
+2. Download the appropriate release when available.
+3. Follow the installation instructions included with that release.
+4. Start MAS and configure your instruments in the mod.
+
+The current development target is MAS 0.12.20. I recommend backing up your installation before testing development builds.
+
+## Development
+
+There are still bugs, especially with certain controllers, vocal charts and performance on older computers. I'm working on those before a proper public release.
+
+If you find a bug, please open an issue and include your MAS version, Plastic Band version, controller model (if relevant), what happened and the rhythm log if available.
+
+## Credits
+
+Developed by Ware (thecaatware).
+
+Thanks to the MAS community and everyone helping me test this thing.
+
+Plastic Band is an unofficial fan project and is not affiliated with Team Salvato, the MAS team or Harmonix.
