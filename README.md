@@ -45,9 +45,9 @@ The mod is still in development. Builds will be available under [Releases](https
 | --- | --- |
 | Standard | Smaller download, without FFmpeg |
 | Full | Includes FFmpeg for additional audio conversion and import features |
-| Genderbend | Adapted for compatible Genderbend versions of MAS |
+| Genderbend | Adapted for Genderbend Mods of MAS |
 
-English, Spanish, Portuguese and Russian translations are planned.
+English is the currently available language. Translations into Spanish, Portuguese, and Russian are planned..
 
 ## Installation
 
