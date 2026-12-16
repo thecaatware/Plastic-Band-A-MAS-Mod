@@ -66,7 +66,7 @@ If you find a bug, please open an issue and include your MAS version, Plastic Ba
 
 ## Credits
 
-Developed by Ware (thecaatware).
+Developed by MeanMrWare (Me).
 
 Thanks to the MAS community and everyone helping me test this thing.
 
