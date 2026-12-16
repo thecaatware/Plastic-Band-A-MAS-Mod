@@ -1,4 +1,6 @@
-# Plastic Band — A Monika After Story Mod
+<p align="center">
+  <img src="./Sin%20t%C3%ADtulo.png" alt="Plastic Band — A Monika After Story Mod" width="100%">
+</p>
 
 [Downloads](https://github.com/thecaatware/Plastic-Band-A-MAS-Mod/releases) · [Report a bug](https://github.com/thecaatware/Plastic-Band-A-MAS-Mod/issues)
 
