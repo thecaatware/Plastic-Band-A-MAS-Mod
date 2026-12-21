@@ -49,6 +49,25 @@ The mod is still in development. Builds will be available under [Releases](https
 
 English is the currently available language. Translations into Spanish, Portuguese, and Russian are planned..
 
+### Other After Story editions
+
+Plastic Band is also being adapted for other
+DDLC After Story mods.
+
+| After Story | Status | Description |
+| --- | --- | --- |
+| Monika After Story | 🟢 In development | Main version of Plastic Band |
+| Just Natsuki | 🟡 Prototype | Experimental port |
+| Just Yuri | 🟡 Prototype | Experimental port |
+| Forever & Ever | ⚪ Planned | Future Sayori adaptation |
+
+Development is currently focused on Monika After Story.
+Work on the other editions will resume after the
+main version reaches a stable release.
+
+Each edition will feature its own character interactions,
+interface, and features adapted to its respective mod.
+
 ## Installation
 
 1. Make sure you have Monika After Story installed.
