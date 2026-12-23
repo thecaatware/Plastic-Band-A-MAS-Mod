@@ -59,7 +59,7 @@ DDLC After Story mods.
 | Monika After Story | 🟢 In development | Main version of Plastic Band |
 | Just Natsuki | 🟡 Prototype | Experimental port |
 | Just Yuri | 🟡 Prototype | Experimental port |
-| Forever & Ever | ⚪ Planned | Future Sayori adaptation |
+| Forever & Ever | Cancelled | |
 
 Development is currently focused on Monika After Story.
 Work on the other editions will resume after the
