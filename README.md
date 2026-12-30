@@ -57,9 +57,9 @@ DDLC After Story mods.
 | After Story | Status | Description |
 | --- | --- | --- |
 | Monika After Story | 🟢 In development | Main version of Plastic Band |
-| Just Natsuki | 🟡 Prototype | Experimental port |
-| Just Yuri | 🟡 Prototype | Experimental port |
-| Forever & Ever | Cancelled | |
+| Just Natsuki | 🟡 In development | Main Version Of Plastic Band |
+| Just Yuri | 🟡 In development | Main Version Of Plastic Band |
+| Forever & Ever | 🟡 Prototype Port |
 
 Development is currently focused on Monika After Story.
 Work on the other editions will resume after the
